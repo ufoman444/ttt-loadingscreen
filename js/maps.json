@@ -1,9 +1,9 @@
 {
- "erzeugt": "2026-11-29T13:27:39.086Z",
+ "erzeugt": "2026-11-30T15:34:19.606Z",
  "sammlungen": [
   "1509773512"
  ],
- "anzahl": 84,
+ "anzahl": 85,
  "exakt": {
   "ttt_minecraft_b5": {
    "img": "https://images.steamusercontent.com/ugc/901001920661845076/D1CB9D3B9FC51B7B6E1646FC18F0A5B89211CCE3/",
@@ -413,6 +413,12 @@
    "id": "1437350402",
    "quelle": "titel"
   },
+  "ttt_island_2024": {
+   "img": "https://images.steamusercontent.com/ugc/2450600311732596693/1E230059055EB5FDDC1206D22A8E03DD81798702/",
+   "titel": "ttt_island_2024",
+   "id": "3257608062",
+   "quelle": "titel"
+  },
   "ttt_minecraft_spooky": {
    "img": "https://images.steamusercontent.com/ugc/394423135479349859/96806FFA98B67D8D579E6BF6FFCFC66E2C9527D1/",
    "titel": "ttt_minecraft_spooky",
@@ -693,6 +699,7 @@
   "tttarchivesge5v1b": "ttt_archives_ge5_v1b",
   "tttarchives": "ttt_archives_ge5_v1b",
   "tttmedievalcastle": "ttt_medieval_castle",
+  "tttisland2024": "ttt_island_2024",
   "tttminecraftspooky": "ttt_minecraft_spooky",
   "tttnighttrap2020": "ttt_nighttrap_2020",
   "tttnighttrap": "ttt_nighttrap",
