@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-12-04T05:17:08.026Z",
+ "erzeugt": "2026-12-05T13:25:42.985Z",
  "sammlungen": [
   "1509773512"
  ],
@@ -419,12 +419,6 @@
    "id": "3257608062",
    "quelle": "titel"
   },
-  "ttt_minecraft_spooky": {
-   "img": "https://images.steamusercontent.com/ugc/394423135479349859/96806FFA98B67D8D579E6BF6FFCFC66E2C9527D1/",
-   "titel": "ttt_minecraft_spooky",
-   "id": "545759248",
-   "quelle": "titel"
-  },
   "ttt_nighttrap_2020": {
    "img": "https://images.steamusercontent.com/ugc/788623467195735961/F6E7284E8745794BC30F87D384172F643A8FF181/",
    "titel": "TTT Nighttrap 2020",
@@ -436,6 +430,12 @@
    "titel": "TTT Nighttrap 2020",
    "id": "1927749387",
    "quelle": "beschreibung"
+  },
+  "ttt_minecraft_spooky": {
+   "img": "https://images.steamusercontent.com/ugc/394423135479349859/96806FFA98B67D8D579E6BF6FFCFC66E2C9527D1/",
+   "titel": "ttt_minecraft_spooky",
+   "id": "545759248",
+   "quelle": "titel"
   },
   "ttt_paradise_resort": {
    "img": "https://images.steamusercontent.com/ugc/2503511900005334007/B60E5CC14A22FE16FB4AC2F235943E63C44ECF1D/",
@@ -700,9 +700,9 @@
   "tttarchives": "ttt_archives_ge5_v1b",
   "tttmedievalcastle": "ttt_medieval_castle",
   "tttisland2024": "ttt_island_2024",
-  "tttminecraftspooky": "ttt_minecraft_spooky",
   "tttnighttrap2020": "ttt_nighttrap_2020",
   "tttnighttrap": "ttt_nighttrap",
+  "tttminecraftspooky": "ttt_minecraft_spooky",
   "tttparadiseresort": "ttt_paradise_resort",
   "tttparadiseresortpixelgun3dport": "ttt_paradise_resort",
   "tttjuniperlodge": "@2940116085",
