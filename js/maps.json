@@ -1,9 +1,9 @@
 {
- "erzeugt": "2026-12-21T11:54:16.441Z",
+ "erzeugt": "2026-12-22T11:41:42.485Z",
  "sammlungen": [
   "1509773512"
  ],
- "anzahl": 85,
+ "anzahl": 89,
  "exakt": {
   "ttt_minecraft_b5": {
    "img": "https://images.steamusercontent.com/ugc/901001920661845076/D1CB9D3B9FC51B7B6E1646FC18F0A5B89211CCE3/",
@@ -287,6 +287,12 @@
    "id": "3537612611",
    "quelle": "titel"
   },
+  "ttt_christmas_bowling": {
+   "img": "https://images.steamusercontent.com/ugc/36357199751843318/6303E6927379C5955FD87052CFEC7713C3F2571D/",
+   "titel": "ttt_christmas_bowling",
+   "id": "353516707",
+   "quelle": "titel"
+  },
   "ttt_diescraper": {
    "img": "https://images.steamusercontent.com/ugc/44573776974950205/013CB246B57CD8A235B55C8EABA42688ACA14B5B/",
    "titel": "ttt_diescraper",
@@ -316,6 +322,12 @@
    "titel": "Denizen (Sandbox + TTT)",
    "id": "3220633082",
    "quelle": "titel-normalisiert"
+  },
+  "ttt_christmas_pool": {
+   "img": "https://images.steamusercontent.com/ugc/36357000189012968/38F692C9C28E905B7DE93C41E11EFD4B20BA7F2B/",
+   "titel": "ttt_christmas_pool",
+   "id": "351220276",
+   "quelle": "titel"
   },
   "ttt_simple_otat1": {
    "img": "https://images.steamusercontent.com/ugc/1665732464124022258/F0196EE7C75DE19561F66A8215340950A3B5C8FE/",
@@ -473,6 +485,12 @@
    "id": "1977839195",
    "quelle": "titel"
   },
+  "ttt_clue_xmas": {
+   "img": "https://images.steamusercontent.com/ugc/1862800643585559203/B687CF9B45B3892472819D7C38B7EAF2FFE73E32/",
+   "titel": "Clue XMAS",
+   "id": "2701275326",
+   "quelle": "beschreibung"
+  },
   "ttt_zingyland_v2a": {
    "img": "https://images.steamusercontent.com/ugc/9760042802072576782/F81590C1CC961260A39DCFA99654D4860C9DBF0B/",
    "titel": "TTT Zingyland",
@@ -491,6 +509,12 @@
    "id": "497077234",
    "quelle": "titel"
   },
+  "@1932802632": {
+   "img": "https://images.steamusercontent.com/ugc/794253671392150226/397B8C87411EDBA42E1ABED119CCBE0B3BD3367E/",
+   "titel": "ttt_Al'sToyBarnXmas",
+   "id": "1932802632",
+   "quelle": "titel-normalisiert"
+  },
   "@3030743243": {
    "img": "https://images.steamusercontent.com/ugc/2050881296738498897/B244416020337034596C4E955196288396342040/",
    "titel": "Submerge | TTT",
@@ -501,6 +525,12 @@
    "img": "https://images.steamusercontent.com/ugc/2476500448953294658/87C6F888E2A7FAA2FEBFCC6C20D7607C18A5B5F2/",
    "titel": "ttt_cornershop",
    "id": "3293172839",
+   "quelle": "titel"
+  },
+  "ttt_67thway_christmas_v1": {
+   "img": "https://images.steamusercontent.com/ugc/1661230886757529614/77685F3EC2A70377250730D2B8BCA16DED724988/",
+   "titel": "ttt_67thway_christmas_v1",
+   "id": "2329936405",
    "quelle": "titel"
   },
   "ttt_minecraft_b6_spooky": {
@@ -672,12 +702,14 @@
   "tttclue2018": "ttt_clue_2018",
   "tttcommunitypool2017": "ttt_community_pool_2017",
   "tttfernwood": "ttt_fernwood",
+  "tttchristmasbowling": "ttt_christmas_bowling",
   "tttdiescraper": "ttt_diescraper",
   "tttcastleblackv5": "ttt_castle_black_v5",
   "tttvillageislandmc": "ttt_villageisland_mc",
   "tttvillageislandmctttminecraftmap": "ttt_villageisland_mc",
   "ttthogwarts": "ttt_hogwarts",
   "denizensandboxttt": "@3220633082",
+  "tttchristmaspool": "ttt_christmas_pool",
   "tttsimpleotat1": "ttt_simple_otat1",
   "tttsimpletttsimpleotat1": "ttt_simple_otat1",
   "tttpanicroomv1ef6": "ttt_panic_room_v1e_f6",
@@ -712,12 +744,16 @@
   "tttmodelrailroad": "ttt_model_railroad",
   "ttttttmodelrailroad": "ttt_model_railroad",
   "tttdragonsreach": "ttt_dragonsreach",
+  "tttcluexmas": "ttt_clue_xmas",
+  "cluexmas": "ttt_clue_xmas",
   "tttzingylandv2a": "ttt_zingyland_v2a",
   "tttzingyland": "ttt_zingyland_v2a",
   "tttmissileisles": "@3469094918",
   "tttcity17": "ttt_city17",
+  "tttalstoybarnxmas": "@1932802632",
   "submergettt": "@3030743243",
   "tttcornershop": "ttt_cornershop",
+  "ttt67thwaychristmasv1": "ttt_67thway_christmas_v1",
   "tttminecraftb6spooky": "ttt_minecraft_b6_spooky",
   "tttminecraftb6spookyhalloweenedition": "ttt_minecraft_b6_spooky",
   "kosenkyo2": "@3333902215",
