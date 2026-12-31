@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-12-30T11:56:40.236Z",
+ "erzeugt": "2026-12-31T12:24:14.876Z",
  "sammlungen": [
   "1509773512"
  ],
@@ -443,16 +443,16 @@
    "id": "1927749387",
    "quelle": "beschreibung"
   },
-  "ttt_minecraft_spooky": {
-   "img": "https://images.steamusercontent.com/ugc/394423135479349859/96806FFA98B67D8D579E6BF6FFCFC66E2C9527D1/",
-   "titel": "ttt_minecraft_spooky",
-   "id": "545759248",
-   "quelle": "titel"
-  },
   "ttt_paradise_resort": {
    "img": "https://images.steamusercontent.com/ugc/2503511900005334007/B60E5CC14A22FE16FB4AC2F235943E63C44ECF1D/",
    "titel": "ttt_paradise_resort (Pixel Gun 3D Port)",
    "id": "3203611801",
+   "quelle": "titel"
+  },
+  "ttt_minecraft_spooky": {
+   "img": "https://images.steamusercontent.com/ugc/394423135479349859/96806FFA98B67D8D579E6BF6FFCFC66E2C9527D1/",
+   "titel": "ttt_minecraft_spooky",
+   "id": "545759248",
    "quelle": "titel"
   },
   "@2940116085": {
@@ -734,9 +734,9 @@
   "tttisland2024": "ttt_island_2024",
   "tttnighttrap2020": "ttt_nighttrap_2020",
   "tttnighttrap": "ttt_nighttrap",
-  "tttminecraftspooky": "ttt_minecraft_spooky",
   "tttparadiseresort": "ttt_paradise_resort",
   "tttparadiseresortpixelgun3dport": "ttt_paradise_resort",
+  "tttminecraftspooky": "ttt_minecraft_spooky",
   "tttjuniperlodge": "@2940116085",
   "tttdharmaville2016": "ttt_dharmaville_2016",
   "tttdharmaville2016map": "ttt_dharmaville_2016",
